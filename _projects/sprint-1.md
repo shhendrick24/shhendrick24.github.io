@@ -8,7 +8,7 @@ header:
   overlay_filter: 0.5
   actions:
     - label: "Read the full write-up on Medium"
-      url: "[https://medium.com/...]"
+      url: "#"
 ---
 
 **Team:** [Names] · **Modality:** [e.g. voice, AR, physical] · **My role:** [What you focused on]
