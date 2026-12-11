@@ -8,11 +8,11 @@ locale: "en-US"
 title: "[Your Name]"
 title_separator: "|"
 subtitle: "Design Portfolio"
-name: "[Your Name]"
+name: "[Shannon Hendrick]"
 description: "HCI design portfolio and design manifesto."
-url: ""          # e.g. "https://yourusername.github.io"
+url: "https://shhendrick24.github.io"    
 baseurl: ""      # "" for a username.github.io repo, or "/repo-name" for a project repo
-repository: ""   # e.g. "yourusername/yourusername.github.io"
+repository: "shhendrick24/shhendrick24.github.io" 
 logo: ""         # optional small logo in the masthead, e.g. "/assets/images/logo.png"
 masthead_title: ""
 breadcrumbs: false
@@ -23,7 +23,7 @@ search: true
 # About you (shows in the sidebar profile on pages with author_profile: true)
 # ------------------------------------------------------------------
 author:
-  name: "[Your Name]"
+  name: "[Shannon Hendrick]"
   avatar: "/assets/images/avatar.png"
   bio: "[One-line bio — e.g. major, class year, what kind of design excites you]"
   location: "Davidson, NC"
