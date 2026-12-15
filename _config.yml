@@ -2,13 +2,13 @@
 # Site settings — replace everything in [BRACKETS]
 # ------------------------------------------------------------------
 remote_theme: "mmistakes/minimal-mistakes@4.28.1"
-minimal_mistakes_skin: "default"   # try: air, aqua, contrast, dark, dirt, neon, mint, plum, sunrise
+minimal_mistakes_skin: "neon"   # try: air, aqua, contrast, dark, dirt, neon, mint, plum, sunrise
 
 locale: "en-US"
-title: "[Your Name]"
+title: "Shannon Hendrick - Design Portfolio"
 title_separator: "|"
 subtitle: "Design Portfolio"
-name: "[Shannon Hendrick]"
+name: "Shannon Hendrick"
 description: "HCI design portfolio and design manifesto."
 url: "https://shhendrick24.github.io"    
 baseurl: ""      # "" for a username.github.io repo, or "/repo-name" for a project repo
@@ -23,29 +23,13 @@ search: true
 # About you (shows in the sidebar profile on pages with author_profile: true)
 # ------------------------------------------------------------------
 author:
-  name: "[Shannon Hendrick]"
+  name: "Shannon Hendrick"
   avatar: "/assets/images/avatar.png"
-  bio: "[One-line bio — e.g. major, class year, what kind of design excites you]"
+  bio: "Hi! My name is Shannon Hendrick, a junior majoring in Data Science at Davidson College. This website
+        is my portfolio for my human computer interaction course. It has my four group design sprints I
+        completed this semester and my design manifesto. I have loved learning about the design process through 
+        this class, and I hope to continue improving my skills in the future."
   location: "Davidson, NC"
-  links:
-    - label: "Email"
-      icon: "fas fa-fw fa-envelope"
-      url: "mailto:[you@davidson.edu]"
-    - label: "GitHub"
-      icon: "fab fa-fw fa-github"
-      url: "https://github.com/[username]"
-    - label: "LinkedIn"
-      icon: "fab fa-fw fa-linkedin"
-      url: "https://www.linkedin.com/in/[username]"
-    - label: "Medium"
-      icon: "fab fa-fw fa-medium"
-      url: "https://medium.com/@[username]"
-
-footer:
-  links:
-    - label: "GitHub"
-      icon: "fab fa-fw fa-github"
-      url: "https://github.com/[username]"
 
 # ------------------------------------------------------------------
 # Content
