@@ -8,7 +8,7 @@ header:
   overlay_filter: 0.6
 ---
 
-**Team:** Casey, Lucy, Shannon Hendrick · **Modality:** Desktop website · **Tools:** Sketching, Figma
+**Team:** Casey O'Keefe, Lucy Budde, Shannon Hendrick · **Modality:** Desktop website · **Tools:** Sketching, Figma
 
 **Watch:** [Carolina Cones walkthrough](https://drive.google.com/file/d/1O99IpZFh_1zfDG67Y2vcyq2HCo9_pevC/view?usp=sharing) · [Andy’s walkthrough](https://drive.google.com/file/d/1BpWmwBIXKTsvc5dHB4qni2bG95Whcim_/view?usp=sharing)
 

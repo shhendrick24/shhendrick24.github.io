@@ -8,7 +8,7 @@ header:
   overlay_filter: 0.55
 ---
 
-**Team:** Shannon Hendrick, Melissa, Jeremiah Duarte · **Modality:** Mobile VR (Google Cardboard) · **Tools:** A-Frame, GitHub
+**Team:** Shannon Hendrick, Melissa Mugengano, Jeremiah Duarte · **Modality:** Mobile VR (Google Cardboard) · **Tools:** A-Frame, GitHub
 
 **Try it:** [Live museum](https://shhendrick-design-sprint-3.netlify.app/) · [Demo video](https://drive.google.com/file/d/1FGf55I-ASKcBXwMmPXAZu86pN0IcZBgy/view?usp=share_link) · [GitHub repo](https://github.com/Hello2006-debug/Design-sprint-3)
 

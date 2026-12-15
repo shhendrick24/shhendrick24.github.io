@@ -8,6 +8,7 @@ header:
   overlay_filter: 0.6
 ---
 
+**Team:** Shannon Hendrick, Casey O'Keefe, Brian Chung, Rafae Kamran
 **Modality:** Desktop, smartwatch and large multi-touch display · **Tools:** Paper prototypes, Figma
 
 ![Old design of Carrburritos](https://miro.medium.com/v2/resize:fit:1400/1*cLCzVqzZWbmM2uelPvoZhQ.png)
