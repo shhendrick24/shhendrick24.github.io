@@ -9,4 +9,4 @@ classes: wide
 author_profile: false
 ---
 
-[Optional: one or two sentences introducing the four sprints.]
+Four group design sprints from my human-computer interaction course this semester, each exploring a different modality: multi-device web design, data visualization, virtual reality, and website redesign.
