@@ -3,7 +3,7 @@ layout: splash
 permalink: /
 title: "Shannon Hendrick"
 header:
-  overlay_color: "#1f2a44"
+  overlay_color: "#F7F8FD"
   actions:
     - label: "Read my Design Manifesto"
       url: "/manifesto/"

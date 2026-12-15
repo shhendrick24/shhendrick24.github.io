@@ -1,0 +1,83 @@
+---
+---
+@charset "utf-8";
+@import url("https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Inter:wght@400;500;600&display=swap");
+
+$global-font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+$header-font-family: "Newsreader", Georgia, serif;
+$text-color: #1B1F3B;
+$primary-color: #312E81;
+$link-color: #4338CA;
+$link-color-hover: #312E81;
+$link-color-visited: #4338CA;
+$masthead-link-color: #1B1F3B;
+$masthead-link-color-hover: #312E81;
+
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
+@import "minimal-mistakes";
+
+/* ---------- Light Blueprint ---------- */
+body {
+  background-color: #F7F8FD;
+  background-image:
+    linear-gradient(rgba(99,102,241,.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(99,102,241,.08) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+h1, h2, h3, h4, .page__title, .archive__item-title {
+  font-family: "Newsreader", Georgia, serif;
+  font-weight: 400;
+  color: #1E1B4B;
+}
+
+/* Top bar */
+.masthead { background: #fff; border-top: 6px solid #312E81; border-bottom: 1.5px dashed #C7CBF5; }
+.greedy-nav { background: #fff; }
+.site-title { font-family: "Newsreader", Georgia, serif; font-weight: 500; }
+.greedy-nav .visible-links a { border-radius: 999px; padding: .35em .9em; }
+.greedy-nav .visible-links a:hover { background: #EEF0FF; }
+.greedy-nav .visible-links a::before { display: none; }
+
+/* Homepage hero: light instead of dark */
+.layout--splash .page__hero--overlay {
+  background-color: transparent !important;
+  color: #1E1B4B;
+  text-shadow: none;
+  border-bottom: 1.5px dashed #C7CBF5;
+}
+.layout--splash .page__hero--overlay .page__title { color: #1E1B4B; font-size: 3.6em; }
+.layout--splash .page__hero--overlay .page__lead { color: #4A4F6A; max-width: 640px; }
+
+/* Buttons */
+.btn { border-radius: 999px; padding: .75em 1.4em; }
+.btn--primary, .page__hero--overlay .btn { background: #312E81; color: #fff; border: none; }
+.btn--primary:hover, .page__hero--overlay .btn:hover { background: #1E1B4B; color: #fff; }
+.btn--info { background: #fff; color: #312E81; border: 1.5px dashed #6366F1; }
+.btn--info:hover { background: #EEF0FF; color: #312E81; }
+
+/* Sprint cards: 4 across, dashed */
+.feature__wrapper {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+  border-bottom: none;
+}
+.feature__wrapper::after { display: none; }
+.feature__item { width: auto !important; margin: 0 !important; float: none !important; }
+.feature__item .archive__item {
+  background: #fff;
+  border: 1.5px dashed #C7CBF5;
+  border-radius: 20px;
+  overflow: hidden;
+  height: 100%;
+}
+.feature__item .archive__item-body { padding: 0 1.2em 1.2em; }
+.feature__item .archive__item-teaser img { border-radius: 0; }
+.archive__item-excerpt { font-size: .85em; color: #4A4F6A; }
+
+/* Sprints grid page cards */
+.grid__item .archive__item { background: #fff; border: 1.5px dashed #C7CBF5; border-radius: 20px; padding: 12px; }
+
+/* Footer */
+.page__footer { background: #fff; color: #4A4F6A; border-top: 1.5px dashed #C7CBF5; }
+.page__footer a { color: #312E81; }
